@@ -8,20 +8,17 @@ Official website: https://winstall.app/
 winget install --id=Git.Git  -e
 winget install --id=Google.Chrome  -e
 winget install --id=Mozilla.Firefox  -e
-winget install --id=ClashVergeRev.ClashVergeRev  -e
 winget install --id=Microsoft.VisualStudioCode  -e
-winget install --id=JetBrains.PyCharm  -e
+winget install -e --id DEEIX-AI.Winc
+winget install -e --id Typst.Typst
 winget install --id=Telegram.TelegramDesktop  -e
 winget install --id=CrystalIDEASoftware.UninstallTool  -e
 winget install --id=CollapseLauncher.Collapse  -e
-winget install --id=MiKTeX.MiKTeX  -e
 winget install --id=Valve.Steam  -e
 winget install --id=Hugo.Hugo.Extended  -e
 winget install --id=monkeyWie.Gopeed  -e
 winget install --id=mulaRahul.Keyviz  -e
 winget install --id=FilesCommunity.Files  -e
-winget install --id=Daum.PotPlayer  -e
-winget install --id=JohnMacFarlane.Pandoc  -e
 winget install --id=PixPin.PixPin  -e
 ```
 
