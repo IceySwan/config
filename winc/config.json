@@ -1,0 +1,96 @@
+{
+  "editor": {
+    "font": "Maple Mono NF CN",
+    "size": 15,
+    "fontLigatures": true,
+    "italicComments": false,
+    "wheelZoom": true,
+    "autoSave": "onFocusChange",
+    "openFolderInNewWindow": false,
+    "openFilesInNewWindow": false,
+    "stickyScroll": true,
+    "wordWrap": true,
+    "minimap": false,
+    "bracketPairColorization": true,
+    "bracketPairGuides": "active",
+    "highlightActiveBracketPair": true,
+    "smoothScrolling": true,
+    "smoothCaretMovement": "snappy",
+    "outline": true,
+    "renderWhitespace": "selection",
+    "cursorBlinking": true,
+    "statusBar": true
+  },
+  "ui": {
+    "animations": true,
+    "size": 16
+  },
+  "tree": {
+    "previewOnClick": true,
+    "autoReveal": true,
+    "stickyScroll": true,
+    "showIndentGuides": true
+  },
+  "terminal": {
+    "enabled": true,
+    "font": "Maple Mono NF CN",
+    "shell": "C:\\Users\\hi\\AppData\\Local\\Microsoft\\WindowsApps\\pwsh.exe",
+    "position": "bottom"
+  },
+  "git": {
+    "enabled": true,
+    "inlineBlame": true,
+    "commitHistory": false,
+    "autoFetch": false,
+    "repositoryScanDepth": 2
+  },
+  "keyboard": {
+    "keymap": "vscode"
+  },
+  "format": {
+    "onSave": true,
+    "onSaveExclude": [
+      "html"
+    ],
+    "commands": {
+      "latex": "latexindent -l -g NUL -",
+      "rust": false,
+      "typst": "typstyle"
+    },
+    "fixOnSave": false
+  },
+  "files": {
+    "trimTrailingWhitespace": true,
+    "insertFinalNewline": true,
+    "exclude": [
+      ".git",
+      ".svn",
+      ".hg",
+      ".idea",
+      ".DS_Store",
+      "__pycache__",
+      ".mypy_cache",
+      ".pytest_cache",
+      ".ruff_cache",
+      ".venv",
+      "venv",
+      "node_modules",
+      "target",
+      "dist"
+    ]
+  },
+  "lsp": {
+    "inlayHints": true,
+    "commands": {
+      "latex": false,
+      "typst": false
+    }
+  },
+  "plugins": {
+    "enabled": false
+  },
+  "theme": "auto",
+  "lightTheme": "catppuccin-latte",
+  "darkTheme": "one-dark",
+  "language": "auto"
+}

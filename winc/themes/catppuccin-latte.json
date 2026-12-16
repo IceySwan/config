@@ -1,0 +1,60 @@
+{
+  // Catppuccin Latte (Zed-inspired, low-glare cool paper background & soft ink)
+  "name": "Catppuccin Latte",
+  "base": "winc-day",
+  "dark": false,
+  "tintedTab": true,
+  "colors": {
+    "frame": "#DCE0E8",
+    "card": "#EFF1F5",
+    "popup": "#E6E9EF",
+    "text": "#4C4F69",
+    "textMuted": "#5C5F77",
+    "textDim": "#7C7F93",
+    "accent": "#8839EF",
+    "accentFill": "#7D36DE",
+    "selection": "#D5D2EC",
+    "error": "#D20F39",
+    "warning": "#AC680B",
+    "gutter": {
+      "normal": "#8C8FA1",
+      "current": "#8839EF"
+    },
+    "git": {
+      "modified": "#B8700E",
+      "added": "#358A24",
+      "deleted": "#D20F39",
+      "conflict": "#D95308"
+    },
+    "syntax": {
+      "text": "#4C4F69",
+      "keyword": "#8839EF",
+      "type": "#AC680B",
+      "string": "#318420",
+      "number": "#C94D06",
+      "comment": "#73778C",
+      "function": "#1E66F5",
+      "decorator": "#127D84",
+      "property": "#556AE6",
+      "interpolation": "#0C81B5"
+    },
+    "ansi": {
+      "black": "#5C5F77",
+      "red": "#D20F39",
+      "green": "#389126",
+      "yellow": "#B8700E",
+      "blue": "#1E66F5",
+      "magenta": "#C855AE",
+      "cyan": "#179299",
+      "white": "#8C8FA1",
+      "brightBlack": "#6C6F85",
+      "brightRed": "#DE293E",
+      "brightGreen": "#40A02B",
+      "brightYellow": "#DF8E1D",
+      "brightBlue": "#456EFF",
+      "brightMagenta": "#EA76CB",
+      "brightCyan": "#209FB5",
+      "brightWhite": "#BCC0CC"
+    }
+  }
+}
