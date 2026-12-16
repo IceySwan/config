@@ -1,0 +1,5 @@
+# 强制 mpv 配置文件与脚本在 Windows 检出时保持 Unix LF 换行符
+*.conf text eol=lf
+*.lua  text eol=lf
+*.json text eol=lf
+*.md   text eol=lf

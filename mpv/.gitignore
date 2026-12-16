@@ -1,0 +1,7 @@
+# 运行时缓存、日志与个人播放记录（防止软链接部署时污染配置仓库）
+cache/
+state/
+files/
+watch_later/
+*.log
+*.jsonl
